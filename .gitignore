@@ -1,0 +1,34 @@
+# VS Code
+.vscode
+
+# Virtual environment
+.venv
+venv/
+env/
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data og logs
+data/
+logs/
+checkpoints/
+
+# System filer
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Docker
+*.env
